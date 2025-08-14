@@ -6,9 +6,9 @@
 
 ## Documentation Index
 
-- [Introduction](#introduction)
-- [Features](#features)
-- [How It Works](#how-it-works)
-- [Tech Stack](#tech-stack)
-- [Getting Started](#getting-started)
-- [Screenshots](#screenshots)
+- [Introduction](#Introduction)
+- [Features](#Features)
+- [How It Works](#How-It-Works)
+- [Tech Stack](#Tech-Stack)
+- [Getting Started](#Getting-Started)
+- [Running the App](#Running-the-App)
