@@ -11,5 +11,5 @@
 - [How It Works](https://github.com/suwasthi/NearAid/wiki/How-It-Works)
 - [Tech Stack](https://github.com/suwasthi/NearAid/wiki/Tech-Stack)
 - [Getting Started](https://github.com/suwasthi/NearAid/wiki/Getting-Started)
-- [Running the App](#(https://github.com/suwasthi/NearAid/wiki/Running-the-app)
+- [Running the App](https://github.com/suwasthi/NearAid/wiki/Running-the-app)
 
