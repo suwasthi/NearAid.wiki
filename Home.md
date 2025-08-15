@@ -6,12 +6,10 @@
 
 ## Documentation Index
 
-## Documentation Index
-
-- [Introduction](#introduction)
-- [Features](#features)
-- [How It Works](#how-it-works)
-- [Tech Stack](#tech-stack)
-- [Getting Started](#getting-started)
-- [Running the App](#running-the-app)
+- [Introduction](https://github.com/suwasthi/NearAid/wiki/Introduction)
+- [Features](https://github.com/suwasthi/NearAid/wiki/Features)
+- [How It Works](https://github.com/suwasthi/NearAid/wiki/How-It-Works)
+- [Tech Stack](https://github.com/suwasthi/NearAid/wiki/Tech-Stack)
+- [Getting Started](https://github.com/suwasthi/NearAid/wiki/Getting-Started)
+- [Running the App](#(https://github.com/suwasthi/NearAid/wiki/Running-the-app)
 
